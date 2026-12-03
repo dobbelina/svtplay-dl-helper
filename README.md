@@ -24,10 +24,10 @@ It is also recommended to download ffmpeg.exe and put in the same folder as svtp
 You can now copy the current Firefox tab's URL with a keyboard shortcut. No shortcut is assigned by default,  
 Choose your own key combination in Customize keyboard shortcuts, (about:keyboard) in Firefox Settings  
 "Copy Tab URL".  
-In svtplay-dl-helper the "Copy Tab URL" default shortcut is **Alt + C**, but it can be changed in svtplay-dl.ini 
+In svtplay-dl-helper the "Copy Tab URL" default shortcut is **Alt + C**, but it can be changed in svtplay-dl.ini   
 (Alt + any other key)
  
-If you want to change the shortcut key **Ctrl + p** to start the download process, you can do that to 
+If you want to change the shortcut key **Ctrl + p** to start the download process, you can do that to   
 in svtplay-dl.ini, (Ctrl + any other key)  
 To exit the program press **F4**
 
