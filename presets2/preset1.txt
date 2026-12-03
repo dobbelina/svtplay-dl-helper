@@ -1,0 +1,6 @@
+default:
+    path: C:\ffmpeg
+    subtitle: true
+    merge_subtitle: true
+    filename: "{title}.s{season}e{episode}.{episodename}.{ext}"
+    verbose: true

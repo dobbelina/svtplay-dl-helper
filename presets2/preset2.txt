@@ -1,0 +1,5 @@
+default:
+    path: C:\ffmpeg
+    subtitle: true
+    filename: "{title}.s{season}e{episode}.{episodename}.{ext}"
+    verbose: true

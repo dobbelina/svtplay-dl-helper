@@ -1,0 +1,9 @@
+default:
+    path: C:\ffmpeg
+    subtitle: true
+    force_subtitle: true 
+    get_all_subtitles: true
+    filename: "{title}.s{season}e{episode}.{episodename}.{ext}"
+    verbose: true
+
+
