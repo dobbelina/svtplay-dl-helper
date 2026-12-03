@@ -56,8 +56,8 @@ Download here: [svtplay-dl-helper.zip](https://github.com/dobbelina/svtplay-dl-h
 ![GitHub release (latest by date)](https://img.shields.io/github/downloads/dobbelina/svtplay-dl-helper/latest/total)
 
 (Windows only)  
-Hoppas du gillar programmet!
-
+Hoppas du gillar programmet!  
+[svtplay-dl-helper issues thread](https://github.com/spaam/svtplay-dl/issues/1833)
 ## Screenshot
 
 <p align="center"><img src="svtplay-dl.png" width="600" /></p>
