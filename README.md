@@ -25,9 +25,9 @@ ProgramPath=C:\ffmpeg\bin\svtplay-dl\svtplay-dl.exe
 Outputfolder=C:\ffmpeg
 Shortcut=p
 ```
-Download here: [svtplay-dl-helper-v1.0.zip](https://github.com/dobbelina/svtplay-dl-helper/releases/download/v1.0-Windows/svtplay-dl-helper-v1.0.zip)
+Download here: [svtplay-dl-helper.zip](https://github.com/dobbelina/svtplay-dl-helper/releases/latest/download/svtplay-dl-helper.zip)
 
-![GitHub Releases (by Release)](https://img.shields.io/github/downloads/dobbelina/svtplay-dl-helper/v1.0-Windows/total)
+![GitHub release (latest by date)](https://img.shields.io/github/downloads/dobbelina/svtplay-dl-helper/latest/total)
 
 (Windows only)  
 Hoppas du gillar programmet!
