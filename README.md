@@ -51,7 +51,8 @@ Firefox Shortcut Alt+=c
 Debug=off
 ```
 
-Download here: [svtplay-dl-helper.zip](https://github.com/dobbelina/svtplay-dl-helper/releases/latest/download/svtplay-dl-helper.zip)
+Download here: [svtplay-dl-helper.zip](https://github.com/dobbelina/svtplay-dl-helper/releases/latest/download/svtplay-dl-helper.zip)  
+Here you can get a yt-dlp version: https://github.com/dobbelina/yt-dlp-multiconfig
 
 ![GitHub release (latest by date)](https://img.shields.io/github/downloads/dobbelina/svtplay-dl-helper/latest/total)
 
