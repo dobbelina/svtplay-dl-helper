@@ -19,7 +19,7 @@ The `path:` switch in the config files sets the download location for the videos
 Please delete any pre-existing config files or they will interfere with this program.  
  
 It is higly recommended to add svtplay-dl to the path variable [How to add path](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)  
-It is also recommended to download ffmpeg.exe and put in the same folder as svtplay-dl-helper.exe.
+It is also recommended to download [ffmpeg.exe](https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip) and put in the same folder as svtplay-dl-helper.exe.
 
 You can now copy the current Firefox tab's URL with a keyboard shortcut. No shortcut is assigned by default,  
 Choose your own key combination in Customize keyboard shortcuts, (about:keyboard) in Firefox Settings  
