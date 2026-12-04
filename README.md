@@ -7,7 +7,7 @@ svtplay-dl program https://svtplay-dl.se/
 
 _**Features**_
 - _3 different svtplay-dl config options_
-- _Debug mode keeps commandline window open_
+- _Debug mode keeps command-line window open_
 - _Makes use of Firefox new "Copy Tab URL" shortcut_
   
   **Instructions**  
