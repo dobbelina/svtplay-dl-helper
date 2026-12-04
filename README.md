@@ -8,7 +8,7 @@ svtplay-dl program https://svtplay-dl.se/
 _**Features**_
 - _3 different svtplay-dl config options_
 - _Debug mode keeps command-line window open_
-- _Makes use of Firefox new "Copy Tab URL" shortcut_
+- _Makes use of Firefox "Copy Tab URL" shortcut feature_
   
   **Instructions**  
 Put svtplay-dl-helper.exe in a folder of your choice.  
@@ -64,7 +64,7 @@ Hoppas du gillar programmet!
 <p align="center"><img src="svtplay-dl.png" width="600" /></p>
 
 ## \*Chrome extension
-[^1]:Download extension [Here](https://raw.githubusercontent.com/dobbelina/svtplay-dl-helper/main/silent-copy-url-Chrome.zip), Extract folder, Open Chrome, Open Manage extensions, Toggle Developer mode, Click **Load unpacked** button and point to extracted folder.  
+[^1]:Chrome extension bundled with the download, Extract folder, Open Chrome, Open Manage extensions, Toggle Developer mode, Click **Load unpacked** button and point to extracted folder.  
 "Copy Tab URL" default shortcut is **Alt + C** but can be changed in the extension settings.  
 You can also download extensions from the [chrome web store](https://chromewebstore.google.com/detail/instant-copy-url/dhalfjnfoocnfpppmkpidbliccemicno), but they have an annoying pop-up when a URL is copied, my extension does not.
 
