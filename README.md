@@ -9,8 +9,8 @@ _**Features**_
 - _Should work in all browsers_
 - _3 different svtplay-dl config options_
 - _Debug mode keeps command-line window open_
-  
-  **Instructions**  
+
+**Instructions**
 Put svtplay-dl-helper.exe in a folder of your choice.  
 First time you run it it will create a settings file called svtplay-dl.ini in the same directory.  
 Open that file with a texteditor and edit the path to svtplay-dl.exe.   
