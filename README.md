@@ -2,13 +2,13 @@
 Browser utility for svtplay-dl with multiple config files
 
 
-svtplay-dl-helper is a utility to facilitate downloads in Firefox or Chrome*[^1] [<sup>See below</sup>](#chrome-extension) with the popular  
+svtplay-dl-helper is a utility to facilitate downloads in all browsers with the popular  
 svtplay-dl program https://svtplay-dl.se/
 
 _**Features**_
+- _Should work in all browsers_
 - _3 different svtplay-dl config options_
 - _Debug mode keeps command-line window open_
-- _Makes use of Firefox "Copy Tab URL" shortcut feature_
   
   **Instructions**  
 Put svtplay-dl-helper.exe in a folder of your choice.  
@@ -18,16 +18,10 @@ A folder is also created called **presets2**, where the **[3 config files](https
 The `path:` switch in the config files sets the download location for the videos/subtitles etc  
 Please delete any pre-existing config files or they will interfere with this program.  
  
-It is highly recommended to add svtplay-dl to the path variable [How to add path](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)  
-It is also recommended to download [ffmpeg.exe](https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip) and put in the same folder as svtplay-dl-helper.exe.
-
-You can now copy the current Firefox tab's URL with a keyboard shortcut. No shortcut is assigned by default,  
-Choose your own key combination in Customize keyboard shortcuts, (about:keyboard) in Firefox Settings  
-"Copy Tab URL".  
-In svtplay-dl-helper the "Copy Tab URL" default shortcut is **Alt + C**, but it can be changed in svtplay-dl.ini   
-(Alt + any other key)
+It is highly recommended to add svtplay-dl.exe to the path variable [How to add path](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)  
+It is also recommended to download [ffmpeg.exe](https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip) and put in the same folder as svtplay-dl.exe.
  
-If you want to change the shortcut key **Ctrl + p** to start the download process, you can do that too   
+If you want to change the shortcut key **Ctrl + p** to start the download process, you can do that   
 in svtplay-dl.ini, (Ctrl + any other key)  
 To exit the program press **F4**
 
@@ -39,15 +33,15 @@ The `Preset1-3` options can be named anything you want, reflecting what you put 
 If you change to `Debug=on` svtplay-dl will stay open for debugging purposes.  
 For more thorough info add `verbose: true` to the [config](https://github.com/dobbelina/svtplay-dl-helper/blob/main/presets2/preset1.txt) file/s
 
-Example below where svtplay-dl has no path because it's added to the path variable:
+Example below where svtplay-dl.exe has no path because it's added to the path variable:
 ```
 [Options]
-ProgramPath=svtplay-dl
+[Options]
+ProgramPath=svtplay-dl.exe
 Preset1=Download Video And Subtitles Merged
 Preset2=Download Video And Subtitles Separate
 Preset3=Download Subtitles Only
 Shortcut download Ctrl+=p
-Firefox Shortcut Alt+=c
 Debug=off
 ```
 
@@ -63,8 +57,4 @@ Hoppas du gillar programmet!
 
 <p align="center"><img src="svtplay-dl.png" width="600" /></p>
 
-## \*Chrome extension
-[^1]:Chrome extension bundled with the download, Extract folder, Open Chrome, Open Manage extensions, Toggle Developer mode, Click **Load unpacked** button and point to extracted folder.  
-"Copy Tab URL" default shortcut is **Alt + C** but can be changed in the extension settings.  
-You can also download extensions from the [chrome web store](https://chromewebstore.google.com/detail/instant-copy-url/dhalfjnfoocnfpppmkpidbliccemicno), but they have an annoying pop-up when a URL is copied, my extension does not.
 
