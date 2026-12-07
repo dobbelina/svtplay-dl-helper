@@ -19,7 +19,7 @@ The `path:` switch in the config files sets the download location for the videos
 Please delete any pre-existing config files or they will interfere with this program.  
  
 It is highly recommended to add svtplay-dl.exe to the path variable [How to add path](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)  
-It is also recommended to download [ffmpeg.exe](https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip) and put in the same folder as svtplay-dl.exe.
+It is also recommended to download [ffmpeg.exe](https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip) <sup>Permalink</sup> and put in the same folder as svtplay-dl.exe.
  
 If you want to change the shortcut key **Ctrl + p** to start the download process, you can do that   
 in svtplay-dl.ini, (Ctrl + any other key)  
